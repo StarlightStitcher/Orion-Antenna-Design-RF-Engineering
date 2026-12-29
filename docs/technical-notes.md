@@ -60,10 +60,27 @@ MATLAB supported antenna calculations and the visualization of exported Ansys fi
 
 The visualization scripts are post-processing tools. They do not replace the underlying HFSS model or independently establish the physical accuracy of the simulation.
 
+## 4. 2.4 GHz dipole and simplified pregnancy phantom
+
+### Model setup
+
+A separate HFSS assignment modeled a 2.4 GHz dipole antenna alongside a simplified pregnancy phantom. The phantom used cylindrical and hemispherical structures to represent skin and muscle. The report specifies a 1 mm dipole diameter, 3 mm dipole split, 50 mm dipole offset, and 0.86 dipole scaling factor. The tissue geometry used a 20 mm skin diameter, 2 mm skin thickness, and 20 mm tissue height. Wet-skin and muscle dielectric properties were imported from a published tissue-property database over the 1–3 GHz range.
+
+### Simulation outputs
+
+The report documents:
+- S11 / reflection-coefficient response for the dipole;
+- 3D gain pattern;
+- magnetic-field distribution;
+- average SAR distribution in the simplified tissue model;
+- electric-field and magnetic-flux-density visualizations.
+
+The report describes a resonant S11 response below −10 dB near the target frequency and field/SAR distributions concentrated more strongly near the antenna-facing tissue surfaces. These are HFSS simulation outputs for the simplified geometry—not measurements on a person, a complete anatomical model, or a clinical exposure/safety determination.
+
 ## 5. Engineering interpretation and limitations
 
 - HFSS plots are numerical simulation results, not direct measurements.
-- The simplified spherical tissue phantom does not reproduce the full anatomical complexity or variability of a human head.
+- The simplified spherical head phantom and the separate cylindrical/hemispherical pregnancy phantom do not reproduce full anatomical complexity or variability.
 - SAR depends on the model geometry, material properties, excitation, boundary conditions, and averaging method. A plotted maximum alone is not a safety or clinical conclusion.
 - The laboratory temperature traces did not demonstrate heating under the reported test conditions.
 - The RF hyperthermia work is an academic engineering investigation, not a clinically validated treatment device.
