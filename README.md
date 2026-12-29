@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/orion-banner.svg" alt="ORION — Antenna Design and RF Engineering" width="100%">
+</p>
+
 # ORION — Antenna Design & RF Engineering
 
 <p align="center">
