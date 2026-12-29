@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="420" viewBox="0 0 1600 420" role="img" aria-labelledby="title desc">
+<title id="title">ORION — Antenna Design and RF Engineering</title>
+<desc id="desc">A dark navy technical banner with a violet-blue electromagnetic wave motif and a stylized four-element microstrip patch antenna array.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#090d25"/><stop offset=".55" stop-color="#15163d"/><stop offset="1" stop-color="#25204f"/></linearGradient>
+  <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6e72ff" stop-opacity="0"/><stop offset=".45" stop-color="#8e8cff"/><stop offset="1" stop-color="#70d9ff" stop-opacity=".15"/></linearGradient>
+  <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e3e6ff"/><stop offset="1" stop-color="#7d83c8"/></linearGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1600" height="420" fill="url(#bg)"/>
+<g fill="none" stroke="#9b9cff" stroke-opacity=".12">
+ <path d="M0 70H1600M0 140H1600M0 210H1600M0 280H1600M0 350H1600"/>
+ <path d="M100 0V420M200 0V420M300 0V420M400 0V420M500 0V420M600 0V420M700 0V420M800 0V420M900 0V420M1000 0V420M1100 0V420M1200 0V420M1300 0V420M1400 0V420M1500 0V420"/>
+</g>
+<g fill="none" stroke="url(#wave)" stroke-width="2" filter="url(#glow)">
+ <path d="M680 210 C780 35 880 35 980 210 S1180 385 1280 210 S1480 35 1580 210"/>
+ <path d="M680 210 C780 90 880 90 980 210 S1180 330 1280 210 S1480 90 1580 210" opacity=".7"/>
+ <path d="M680 210 C780 145 880 145 980 210 S1180 275 1280 210 S1480 145 1580 210" opacity=".5"/>
+</g>
+<g transform="translate(1110 95)" opacity=".95">
+ <path d="M0 155 L205 85 L410 155 L205 225Z" fill="#30386f" stroke="#a6b3ff" stroke-width="2"/>
+ <path d="M0 155 L0 175 L205 245 L205 225Z" fill="#202957" stroke="#8390db" stroke-width="1.5"/>
+ <path d="M205 225 L410 155 L410 175 L205 245Z" fill="#171e48" stroke="#8390db" stroke-width="1.5"/>
+ <g fill="url(#metal)" stroke="#f0efff" stroke-width="1.5">
+  <path d="M60 145 L145 116 L185 130 L100 160Z"/>
+  <path d="M235 112 L320 83 L360 97 L275 127Z"/>
+  <path d="M60 183 L145 154 L185 168 L100 198Z"/>
+  <path d="M235 150 L320 121 L360 135 L275 165Z"/>
+ </g>
+ <g stroke="#b8c6ff" stroke-width="2" fill="none" opacity=".8">
+  <path d="M122 154L122 185M297 121L297 152M122 192L122 222M297 159L297 189"/>
+ </g>
+</g>
+<g fill="#c9caff" opacity=".75">
+ <circle cx="1010" cy="65" r="2"/><circle cx="1060" cy="320" r="2"/><circle cx="1480" cy="55" r="2"/><circle cx="1530" cy="345" r="2"/><circle cx="900" cy="350" r="1.5"/>
+</g>
+<g font-family="Inter,Segoe UI,Arial,sans-serif">
+ <text x="105" y="158" fill="#aeb7ff" font-size="21" letter-spacing="7">ANTENNA DESIGN  /  RF ENGINEERING</text>
+ <text x="100" y="265" fill="#ffffff" font-size="112" font-weight="700" letter-spacing="5">ORION</text>
+ <path d="M108 292H660" stroke="#8e8cff" stroke-width="3"/>
+ <text x="108" y="337" fill="#d3d8ff" font-size="25" letter-spacing="2">Electromagnetics · Simulation · Prototyping · Measurement</text>
+</g>
+</svg>
