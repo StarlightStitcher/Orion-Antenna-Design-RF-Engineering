@@ -74,4 +74,4 @@ The project documentation is based on the supplied course reports and working fi
 - *HW 5: 5.8 GHz Probe Fed Patch Antenna Array*;
 - *HW 6: Hyperthermia Measurements*;
 - MATLAB antenna-calculation and Ansys field-plotting scripts;
-- exported HFSS field plots and model visualizations.
+- HFSS field plots and model visualizations reproduced in the supplied course reports; standalone plot exports are not included in this repository.
