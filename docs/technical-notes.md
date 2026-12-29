@@ -2,6 +2,22 @@
 
 This document expands on the engineering methods and reasoning behind the projects summarized in the repository README.
 
+## 0. 2.4 GHz rectangular microstrip patch antenna
+
+### Design and fabrication
+
+The HW 3 report documents a rectangular microstrip patch antenna designed on 1.5 mm FR4 with relative permittivity 4.4. MATLAB calculations were used to estimate patch width, effective permittivity, effective length, feed geometry, and strip width. The antenna was modeled in Ansys HFSS with a 1–4 GHz frequency sweep, then fabricated using copper tape on single-sided FR4 and a soldered coaxial feed.
+
+Reported design values include a patch width of 38.036 mm, refined effective length of 28.695 mm, and strip width of 2.87 mm.
+
+### Simulation and measurement
+
+- **HFSS simulation:** a resonant response near 2.40 GHz with a minimum S11 of approximately −17 dB.
+- **Physical measurement:** the fabricated antenna resonated at approximately 2.408 GHz with measured S11 of −12.81 dB using a Keysight FieldFox Microwave Analyzer.
+- The measured result remained below the project's −10 dB return-loss criterion. The report discusses fabrication tolerances, FR4 variation, copper-tape edges, and soldering/feed effects as possible contributors to the simulation-to-measurement difference.
+
+The measured values above belong to the single fabricated 2.4 GHz patch reported in HW 3. They should not be mixed with the separate 2 × 2 probe-fed array results from HW 5.
+
 ## 1. 5.8 GHz probe-fed patch antenna array
 
 ### Design basis
