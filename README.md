@@ -11,7 +11,7 @@
 
 ORION is a portfolio of antenna and radio-frequency engineering work developed through biomedical and electrical engineering projects. It documents the path from analytical design and numerical modeling to electromagnetic simulation, physical prototyping, and laboratory measurement.
 
-The work is organized around four themes: **microstrip antenna design**, **antenna arrays**, **RF interaction with biological tissue**, and **wireless biomedical instrumentation**.
+The work is organized around three technical themes: **microstrip antenna design**, **antenna arrays**, and **RF interaction with biological tissue**. The wearable wireless-biometric system is now documented separately in [HERMES](https://github.com/StarlightStitcher/HERMES-Wireless-Biometric-Transmission).
 
 ![Conceptual 2 × 2 probe-fed patch array](assets/orion-array-concept.svg)
 
@@ -52,13 +52,17 @@ A separate laboratory experiment used a skin-mimicking gel, fiber-optic temperat
 
 **Tools:** Ansys HFSS, MATLAB, RF chamber, fiber-optic temperature sensors, Keysight FieldFox
 
-### 04 · Wireless biometric data transmission
+### Related project · HERMES wearable biometric system
 
-**Antenna integration for a wearable biomedical system**
+The wearable sensing and RF-transmission project has its own repository: [HERMES — Wearable Biometric Data Transmission System](https://github.com/StarlightStitcher/HERMES-Wireless-Biometric-Transmission). It documents the Arduino Leonardo, MAX30102, DHT22, nRF24L01+ radio, and custom 2.4 GHz patch antenna, while preserving the report's validation boundary around receiver-side wireless testing.
 
-A battery-powered wireless biometric monitoring prototype combined an Arduino Leonardo, MAX30102 pulse-oximetry sensor, DHT22 environmental sensor, and nRF24L01+ radio. A custom 2.4 GHz microstrip patch antenna was designed, simulated, fabricated, and tested for integration with the wireless system.
+### 04 · 2.4 GHz dipole and simplified pregnancy phantom
 
-**Tools:** Arduino, MATLAB, Ansys HFSS, Keysight FieldFox, nRF24L01+
+**RF exposure modeling · tissue layers · SAR visualization**
+
+A 2.4 GHz dipole antenna was modeled in Ansys HFSS alongside a simplified pregnancy phantom composed of skin and muscle structures. The report describes imported wet-skin and muscle dielectric properties, an S11 response, far-field gain, electric and magnetic field visualizations, and average SAR distribution. The SAR and field plots are simulation outputs from a simplified geometry; they are not a clinical exposure assessment or a safety determination.
+
+**Tools:** Ansys HFSS, MATLAB
 
 ## Technical capabilities demonstrated
 
