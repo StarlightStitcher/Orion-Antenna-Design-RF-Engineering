@@ -29,3 +29,9 @@ This portfolio does not claim:
 - that the 2.35 GHz experiment validates the 5.8 GHz HFSS model;
 - that simulated SAR values establish safe or unsafe human exposure;
 - that simulated antenna performance is equivalent to measured performance.
+
+
+## 2.4 GHz dipole and pregnancy-phantom simulation
+
+The supplied HFSS report documents a 2.4 GHz dipole model near a simplified skin-and-muscle pregnancy phantom, with S11, gain, magnetic-field, electric-field, magnetic-flux-density, and average-SAR plots. These are simulated results from a simplified model. They do not establish measured exposure in a person, clinical safety, or biological outcomes.
+
