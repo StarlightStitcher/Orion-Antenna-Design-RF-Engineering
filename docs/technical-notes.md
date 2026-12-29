@@ -60,10 +60,6 @@ MATLAB supported antenna calculations and the visualization of exported Ansys fi
 
 The visualization scripts are post-processing tools. They do not replace the underlying HFSS model or independently establish the physical accuracy of the simulation.
 
-## 4. Related imaging and signal-processing coursework
-
-The Fourier-transform assignment explores 2D FFTs, k-space, phase-component swapping, and low-pass / high-pass filtering in MATLAB. It demonstrates computational signal and image-processing skills, but it is a separate exercise from the antenna and RF projects. It is therefore treated as supporting coursework rather than as an antenna-design result.
-
 ## 5. Engineering interpretation and limitations
 
 - HFSS plots are numerical simulation results, not direct measurements.
@@ -77,6 +73,5 @@ The Fourier-transform assignment explores 2D FFTs, k-space, phase-component swap
 The project documentation is based on the supplied course reports and working files:
 - *HW 5: 5.8 GHz Probe Fed Patch Antenna Array*;
 - *HW 6: Hyperthermia Measurements*;
-- *HW 7: Fourier Transform*;
 - MATLAB antenna-calculation and Ansys field-plotting scripts;
 - exported HFSS field plots and model visualizations.
