@@ -75,7 +75,7 @@ A battery-powered wireless biometric monitoring prototype combined an Arduino Le
 
 - `README.md` — portfolio overview and project summaries
 - `docs/` — detailed technical notes, methods, results, and limitations
-- `assets/` — selected figures and visual documentation
+- `assets/` — project banner and a clearly labeled conceptual array illustration
 
 ## Technical documentation
 
