@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101a35"/><stop offset="1" stop-color="#211b45"/></linearGradient>
+ <linearGradient id="sub" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#a9b8d7"/><stop offset="1" stop-color="#68799e"/></linearGradient>
+ <linearGradient id="patch" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e3c8ff"/><stop offset="1" stop-color="#8e75c8"/></linearGradient>
+ <filter id="shadow"><feGaussianBlur stdDeviation="10"/></filter>
+</defs>
+<rect width="1200" height="680" rx="28" fill="url(#bg)"/>
+<g fill="#c5b8ee" opacity=".6"><circle cx="90" cy="85" r="2"/><circle cx="1060" cy="100" r="2"/><circle cx="1120" cy="540" r="2"/><circle cx="160" cy="590" r="2"/><circle cx="970" cy="600" r="1.5"/></g>
+<text x="64" y="76" fill="#fff" font-family="Arial,sans-serif" font-size="34" font-weight="700">ORION · 5.8 GHz probe-fed patch array</text>
+<text x="64" y="112" fill="#c9c5df" font-family="Arial,sans-serif" font-size="18">Conceptual geometry based on the documented 2 × 2 HFSS design · not an HFSS render</text>
+<ellipse cx="575" cy="510" rx="370" ry="55" fill="#000" opacity=".3" filter="url(#shadow)"/>
+<!-- substrate -->
+<polygon points="240,260 760,170 1000,300 475,400" fill="url(#sub)" stroke="#d8e2f7" stroke-width="3"/>
+<polygon points="475,400 1000,300 1000,350 475,452" fill="#506183" stroke="#aab8d2" stroke-width="2"/>
+<polygon points="240,260 475,400 475,452 240,312" fill="#7788aa" stroke="#aab8d2" stroke-width="2"/>
+<!-- patches -->
+<g fill="url(#patch)" stroke="#f0e6ff" stroke-width="3">
+ <polygon points="330,265 475,240 535,273 390,298"/>
+ <polygon points="580,220 725,195 785,228 640,253"/>
+ <polygon points="455,335 600,310 660,343 515,368"/>
+ <polygon points="705,290 850,265 910,298 765,323"/>
+</g>
+<!-- probe pins -->
+<g stroke="#f5dca7" stroke-width="7" stroke-linecap="round">
+ <path d="M430 286 L430 393"/><path d="M680 240 L680 347"/><path d="M555 356 L555 445"/><path d="M805 310 L805 395"/>
+</g>
+<g fill="#f5dca7"><circle cx="430" cy="286" r="7"/><circle cx="680" cy="240" r="7"/><circle cx="555" cy="356" r="7"/><circle cx="805" cy="310" r="7"/></g>
+<!-- labels -->
+<g font-family="Arial,sans-serif" fill="#fff">
+ <text x="300" y="205" font-size="19" font-weight="700">Patch elements</text>
+ <path d="M420 212 L420 245" stroke="#fff" stroke-width="2" fill="none"/>
+ <text x="835" y="175" font-size="19" font-weight="700">FR4 substrate</text>
+ <path d="M900 184 L875 275" stroke="#fff" stroke-width="2" fill="none"/>
+ <text x="75" y="475" font-size="19" font-weight="700">Coaxial probe feeds</text>
+ <path d="M260 462 L430 390" stroke="#fff" stroke-width="2" fill="none"/>
+ <text x="830" y="480" font-size="19" font-weight="700">Ground plane</text>
+ <path d="M880 460 L910 355" stroke="#fff" stroke-width="2" fill="none"/>
+</g>
+<rect x="64" y="555" width="1072" height="70" rx="14" fill="#ffffff" opacity=".08" stroke="#b8a6e8" stroke-opacity=".5"/>
+<g font-family="Arial,sans-serif" fill="#e8e5f4" font-size="17">
+ <text x="90" y="584">Design basis</text><text x="90" y="608" font-weight="700">5.8 GHz · 1.5 mm FR4 · εr = 4.4</text>
+ <text x="450" y="584">Simulation focus</text><text x="450" y="608" font-weight="700">S11 · matching · mutual coupling</text>
+ <text x="835" y="584">Feed structure</text><text x="835" y="608" font-weight="700">Four coaxial probe feeds</text>
+</g>
+</svg>
