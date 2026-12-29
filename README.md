@@ -1,64 +1,78 @@
 # ORION — Antenna Design & RF Engineering
 
-A collection of antenna design, electromagnetic simulation, fabrication, and experimental RF projects developed through biomedical and electrical engineering coursework.
+<p align="center">
+  <strong>Electromagnetic design, RF simulation, measurement, and biomedical applications</strong><br>
+  MATLAB · Ansys HFSS · RF instrumentation · Antenna prototyping
+</p>
 
-ORION brings together practical work in antenna theory, RF communication, electromagnetic modeling, and biomedical applications. Projects span the design and characterization of individual microstrip patch antennas, antenna arrays, wireless biometric transmission, and RF hyperthermia.
+ORION is a portfolio of antenna and radio-frequency engineering work developed through biomedical and electrical engineering projects. It documents the path from analytical design and numerical modeling to electromagnetic simulation, physical prototyping, and laboratory measurement.
 
-## Project Portfolio
+The work is organized around four themes: **microstrip antenna design**, **antenna arrays**, **RF interaction with biological tissue**, and **wireless biomedical instrumentation**.
 
-### 01 — 2.4 GHz Microstrip Patch Antenna
+## Project highlights
 
-**Focus:** Antenna design, simulation, fabrication, and characterization.
+### 01 · 2.4 GHz microstrip patch antenna
 
-Designed a rectangular microstrip patch antenna using a 1.5 mm FR4 substrate. Analytical calculations and MATLAB were used to determine antenna dimensions, effective dielectric constant, resonant length, and feed location. The design was modeled in Ansys HFSS, fabricated using copper tape and FR4, and characterized using a Keysight FieldFox.
+**Design → simulation → fabrication → measurement**
+
+A rectangular microstrip patch antenna was designed around a 1.5 mm FR4 substrate. MATLAB calculations were used to estimate the patch geometry and feed location; the design was then modeled in Ansys HFSS, fabricated using copper tape and FR4, and characterized with a Keysight FieldFox.
+
+**Engineering focus**
+- Analytical patch sizing and feed placement
+- HFSS modeling and resonant behavior
+- Physical fabrication and RF measurement
 
 **Tools:** MATLAB, Ansys HFSS, Keysight FieldFox
 
-### 02 — 5.8 GHz Probe-Fed Patch Antenna Array
+### 02 · 5.8 GHz probe-fed patch antenna array
 
-**Focus:** Antenna array design and electromagnetic simulation.
+**A 2 × 2 array with individually evaluated element response**
 
-Designed and simulated a 2×2 probe-fed rectangular patch antenna array using a 1.5 mm FR4 substrate. MATLAB calculations supported array geometry and feed placement, while Ansys HFSS was used to model the antenna structure and evaluate its frequency response, return loss, and mutual coupling.
+A four-element rectangular patch array was designed for 5.8 GHz on a 1.5 mm FR4 substrate (relative permittivity 4.4). MATLAB calculations informed the patch dimensions and coaxial probe-feed locations. The array was modeled in Ansys HFSS and evaluated using S-parameter results.
+
+The simulated array showed resonant behavior near the target band, with all four element responses meeting the project's −10 dB return-loss criterion at or near 5.8 GHz. The two pairs of S11 curves differed, providing an opportunity to examine the influence of element position and mutual coupling.
 
 **Tools:** MATLAB, Ansys HFSS
 
-### 03 — RF Hyperthermia & Biological-Tissue Modeling
+### 03 · RF hyperthermia and biological-tissue modeling
 
-**Focus:** Biomedical electromagnetics and RF energy deposition.
+**Biomedical electromagnetics · tissue loading · SAR**
 
-Developed a 2×2 patch antenna array for an RF hyperthermia application. A simplified electromagnetic tissue model representing skin, bone, and brain tissue was developed using biological dielectric properties. Ansys HFSS was used to evaluate antenna behavior and specific absorption rate (SAR). Experimental RF heating was also conducted using skin-mimicking gel, fiber-optic temperature sensors, and an RF chamber.
+A 2 × 2 patch-array design was investigated for an RF hyperthermia application. A simplified, layered head model represented skin, cortical bone, and brain tissue using dielectric properties from a published tissue-property reference. HFSS simulations were used to examine antenna matching in the presence of the tissue model and to visualize specific absorption rate (SAR).
 
-**Tools:** Ansys HFSS, RF chamber, fiber-optic temperature sensors
+A separate laboratory experiment used a skin-mimicking gel, fiber-optic temperature probes, an RF chamber, and a 2.35 GHz antenna setup. The measured temperature traces did not show a temperature rise under the low-gain conditions used. This is documented as an experimental limitation—not presented as successful heating validation of the 5.8 GHz simulation.
 
-### 04 — Wireless Biometric Data Transmission
+**Tools:** Ansys HFSS, MATLAB, RF chamber, fiber-optic temperature sensors, Keysight FieldFox
 
-**Focus:** Antenna integration and wireless biomedical instrumentation.
+### 04 · Wireless biometric data transmission
 
-Developed a battery-powered wireless biometric monitoring system using an Arduino Leonardo, MAX30102 pulse-oximetry sensor, DHT22 environmental sensor, and nRF24L01+ transceiver. A custom 2.4 GHz microstrip patch antenna was designed, simulated, fabricated, and tested before integration into the wireless communication system.
+**Antenna integration for a wearable biomedical system**
+
+A battery-powered wireless biometric monitoring prototype combined an Arduino Leonardo, MAX30102 pulse-oximetry sensor, DHT22 environmental sensor, and nRF24L01+ radio. A custom 2.4 GHz microstrip patch antenna was designed, simulated, fabricated, and tested for integration with the wireless system.
 
 **Tools:** Arduino, MATLAB, Ansys HFSS, Keysight FieldFox, nRF24L01+
 
-## Technical Areas
+## Technical capabilities demonstrated
 
-- Microstrip patch antenna design
-- Antenna arrays and probe-fed structures
-- Electromagnetic simulation and modeling
-- Impedance matching and S-parameter analysis
-- Return loss and resonant-frequency characterization
-- RF measurement and experimental validation
-- Biological-tissue electromagnetic modeling
-- Specific absorption rate (SAR) analysis
-- Wireless biomedical instrumentation
+| Area | Work represented |
+|---|---|
+| Antenna design | Rectangular microstrip patches, probe-fed elements, 2 × 2 arrays |
+| RF simulation | HFSS geometry, frequency sweeps, field visualization, tissue loading |
+| RF characterization | S11 / return loss, resonant frequency, impedance matching |
+| Biomedical electromagnetics | Layered tissue model, SAR distribution, RF hyperthermia investigation |
+| Prototyping | Antenna fabrication and wireless sensor integration |
+| Computation | MATLAB design calculations, data processing, and visualization |
 
-## Software & Equipment
+## Repository contents
 
-- MATLAB
-- Ansys HFSS
-- Keysight FieldFox
-- Arduino IDE
+- `README.md` — portfolio overview and project summaries
+- `docs/` — detailed technical notes, methods, results, and limitations
+- `assets/` — selected figures and visual documentation
+
+## Scope and interpretation
+
+ORION includes coursework-based designs, simulations, prototypes, and laboratory investigations. Simulation results are identified as simulation results; physical measurements are described separately. The hyperthermia study is an engineering investigation and is **not** evidence of a clinically validated treatment system or a demonstrated therapeutic heating outcome.
 
 ## About
 
-ORION represents hands-on exploration of electromagnetic engineering, from analytical antenna design and simulation to physical fabrication, measurement, and biomedical application.
-
-*Project documentation and results are organized by individual project.*
+ORION reflects an interest in the intersection of RF engineering and biomedical technology—particularly antennas, sensors, wireless instrumentation, and electromagnetic interaction with biological tissue.
