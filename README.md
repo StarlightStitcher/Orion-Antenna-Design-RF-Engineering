@@ -9,6 +9,10 @@ ORION is a portfolio of antenna and radio-frequency engineering work developed t
 
 The work is organized around four themes: **microstrip antenna design**, **antenna arrays**, **RF interaction with biological tissue**, and **wireless biomedical instrumentation**.
 
+![Conceptual 2 × 2 probe-fed patch array](assets/orion-array-concept.svg)
+
+<sub>Conceptual illustration of the documented 5.8 GHz array geometry; not a screenshot or field result from Ansys HFSS.</sub>
+
 ## Project highlights
 
 ### 01 · 2.4 GHz microstrip patch antenna
@@ -68,6 +72,12 @@ A battery-powered wireless biometric monitoring prototype combined an Arduino Le
 - `README.md` — portfolio overview and project summaries
 - `docs/` — detailed technical notes, methods, results, and limitations
 - `assets/` — selected figures and visual documentation
+
+## Technical documentation
+
+- [Detailed technical notes](docs/technical-notes.md) — design basis, simulation approach, and interpretation.
+- [Results and limitations](docs/results-and-limitations.md) — separates analytical, simulated, and measured evidence.
+- [MATLAB scripts](scripts/README.md) — selected calculation and post-processing utilities.
 
 ## Scope and interpretation
 
