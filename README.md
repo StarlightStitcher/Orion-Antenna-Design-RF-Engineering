@@ -72,8 +72,10 @@ A 2.4 GHz dipole antenna was modeled in Ansys HFSS alongside a simplified pregna
 | RF simulation | HFSS geometry, frequency sweeps, field visualization, tissue loading |
 | RF characterization | S11 / return loss, resonant frequency, impedance matching |
 | Biomedical electromagnetics | Layered tissue model, SAR distribution, RF hyperthermia investigation |
-| Prototyping | Antenna fabrication and wireless sensor integration |
+| Prototyping | Antenna fabrication and RF measurement |
 | Computation | MATLAB design calculations, data processing, and visualization |
+
+The wearable wireless sensor integration work is maintained in the separate [HERMES repository](https://github.com/StarlightStitcher/HERMES-Wireless-Biometric-Transmission).
 
 ## Repository contents
 
