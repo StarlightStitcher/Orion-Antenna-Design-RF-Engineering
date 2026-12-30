@@ -1,6 +1,6 @@
 # MATLAB scripts
 
-This directory contains selected MATLAB utilities used in the ORION antenna and RF coursework.
+This directory contains selected MATLAB utilities used in the ORION antenna and RF coursework. The files are curated source utilities; the original course datasets and full HFSS projects are not bundled here.
 
 | File | Purpose |
 |---|---|
@@ -27,3 +27,12 @@ plot_aedtplt("Average_SAR_Plot.aedtplt");
 The temperature plotting script expects `Temp_V_Time_1.csv` and `Temp_V_Time_2.csv` in the current working directory.
 
 These are post-processing and first-pass calculation utilities. They do not replace HFSS simulation setup or independent experimental validation.
+
+
+## Input data availability
+
+The plotting functions require source CSV or AEDTPLT exports supplied separately. Those raw exports are not included in this repository, so the scripts are documented as reusable post-processing utilities rather than as a fully reproducible dataset package. The temperature script expects two CSV files named in the code; no synthetic replacement data is provided.
+
+## Scope
+
+The 5.8 GHz patch calculation script is a first-pass analytical design utility. It is not a general-purpose solver for the 2.4 GHz patch, dipole, or tissue phantom. The HFSS model files and original raw measurement exports are outside the current repository archive.
