@@ -65,18 +65,7 @@ The accompanying experiment used skin-mimicking gel and a 2.35 GHz antenna setup
 
 The 2.35 GHz laboratory setup and the 5.8 GHz HFSS tissue-model study are distinct parts of the investigation. The temperature experiment therefore does not validate heating predicted by the 5.8 GHz simulation. The negative temperature result is retained because it is an important part of the experimental record.
 
-## 3. MATLAB computation and visualization
-
-MATLAB supported antenna calculations and the visualization of exported Ansys field data. The supplied plotting utilities include routines for:
-- 2D line plots, including S11 data;
-- 3D scatter visualization of far-field or gain data;
-- plotting Ansys `.aedtplt` field exports;
-- dense volumetric point-cloud views;
-- mesh and slice visualizations.
-
-The visualization scripts are post-processing tools. They do not replace the underlying HFSS model or independently establish the physical accuracy of the simulation.
-
-## 4. 2.4 GHz dipole and simplified pregnancy phantom
+## 3. 2.4 GHz dipole and simplified pregnancy phantom
 
 ### Model setup
 
@@ -92,6 +81,17 @@ The report documents:
 - electric-field and magnetic-flux-density visualizations.
 
 The report describes a resonant S11 response below −10 dB near the target frequency and field/SAR distributions concentrated more strongly near the antenna-facing tissue surfaces. These are HFSS simulation outputs for the simplified geometry—not measurements on a person, a complete anatomical model, or a clinical exposure/safety determination.
+
+## 4. MATLAB computation and visualization
+
+MATLAB supported antenna calculations and the visualization of exported Ansys field data. The supplied plotting utilities include routines for:
+- 2D line plots, including S11 data;
+- 3D scatter visualization of far-field or gain data;
+- plotting Ansys `.aedtplt` field exports;
+- dense volumetric point-cloud views;
+- mesh and slice visualizations.
+
+The visualization scripts are post-processing tools. They do not replace the underlying HFSS model or independently establish the physical accuracy of the simulation.
 
 ## 5. Engineering interpretation and limitations
 
