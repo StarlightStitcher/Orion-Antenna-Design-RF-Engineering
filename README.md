@@ -90,6 +90,10 @@ The wearable sensing and RF-transmission project has its own repository: [HERMES
 
 ORION includes coursework-based designs, simulations, prototypes, and laboratory investigations. Simulation results are identified as simulation results; physical measurements are described separately. The hyperthermia study is an engineering investigation and is **not** evidence of a clinically validated treatment system or a demonstrated therapeutic heating outcome.
 
+## Archive status
+
+The ORION portfolio documentation is complete for the source materials currently available. The repository includes the project summaries, technical notes, evidence/limitations summary, MATLAB utility scripts, existing banner, and conceptual array illustration. Original HFSS project files and raw measurement exports were not part of the supplied archive and have not been reconstructed.
+
 ## About
 
 ORION reflects an interest in the intersection of RF engineering and biomedical technology—particularly antennas, sensors, wireless instrumentation, and electromagnetic interaction with biological tissue.
